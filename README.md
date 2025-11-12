@@ -130,7 +130,7 @@ GameManager (Singleton)
 
 | Package | Version | Required |
 | ------- | ------- | -------- |
-| Unity | 2021.3+ | Yes |
+| Unity | 6 | Yes |
 | Mirror Networking | Latest | Yes |
 | Steamworks.NET | Latest | Yes |
 | Dissonance Voice Chat | Latest | Yes |
